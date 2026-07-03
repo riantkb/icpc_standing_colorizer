@@ -398,5 +398,21 @@
       "<span class=\"user-yellow\">Solalyth</span>",
       "<span class=\"user-yellow\">hir35</span>"
     ]
+  },
+  "triC": {
+    "team_rating": 1380,
+    "members": [
+      "<span class=\"user-green\">Harui</span>",
+      "<span class=\"user-cyan\">w0t0</span>",
+      "<span class=\"user-unrated\">yakizyake</span>"
+    ]
+  },
+  "Wanko in lunch": {
+    "team_rating": 2045,
+    "members": [
+      "<span class=\"user-cyan\">N_noa21</span>",
+      "<span class=\"user-blue\">breso</span>",
+      "<span class=\"user-blue\">hayatroid</span>"
+    ]
   }
 }

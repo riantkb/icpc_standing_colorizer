@@ -462,5 +462,21 @@
       "<span class=\"user-blue\">tardigrade</span>",
       "<span class=\"user-blue\">RWD</span>"
     ]
+  },
+  "CTRL New Classic": {
+    "team_rating": 301,
+    "members": [
+      "\u3086\u30fc\u308c\u3044",
+      "\u53e4\u660e\u5730\u3042\u30fc\u307f\u3042",
+      "\u3057\u308d\u3044\u306c\u7ae5\u5b50"
+    ]
+  },
+  "W968267568": {
+    "team_rating": 1416,
+    "members": [
+      "<span class=\"user-cyan\">Bahha</span>",
+      "<span class=\"user-green\">kuratsuji</span>",
+      "<span class=\"user-green\">polyphenol</span>"
+    ]
   }
 }

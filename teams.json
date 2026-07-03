@@ -56,10 +56,10 @@
     ]
   },
   "corbeau": {
-    "team_rating": 2019,
+    "team_rating": 2046,
     "members": [
       "<span class=\"user-yellow\">Kyo_s_s</span>",
-      "Ackvy",
+      "<span class=\"user-cyan\">Ack61</span>",
       "<span class=\"user-green\">Vinomial</span>"
     ]
   },
@@ -389,6 +389,14 @@
       "<span class=\"user-yellow\">AKAGI_REDSUNS</span>",
       "<span class=\"user-yellow\">hato_</span>",
       "<span class=\"user-yellow\">kouty</span>"
+    ]
+  },
+  "ssh": {
+    "team_rating": 2454,
+    "members": [
+      "<span class=\"user-yellow\">Series_205</span>",
+      "<span class=\"user-yellow\">Solalyth</span>",
+      "<span class=\"user-yellow\">hir35</span>"
     ]
   }
 }

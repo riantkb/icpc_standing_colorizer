@@ -422,5 +422,21 @@
       "<span class=\"user-cyan\">lumiere_</span>",
       "<span class=\"user-green\">serelia</span>"
     ]
+  },
+  "NUbies": {
+    "team_rating": 1636,
+    "members": [
+      "<span class=\"user-cyan\">chihi311</span>",
+      "<span class=\"user-cyan\">aruru88</span>",
+      "<span class=\"user-green\">orangekid</span>"
+    ]
+  },
+  "coin masters": {
+    "team_rating": 1317,
+    "members": [
+      "<span class=\"user-green\">itto4869</span>",
+      "<span class=\"user-green\">chlorine__</span>",
+      "<span class=\"user-green\">ta2maru</span>"
+    ]
   }
 }

@@ -382,5 +382,13 @@
       "<span class=\"user-cyan\">olff</span>",
       "<span class=\"user-green\">stratempest</span>"
     ]
+  },
+  "winter_HPK": {
+    "team_rating": 2342,
+    "members": [
+      "<span class=\"user-yellow\">AKAGI_REDSUNS</span>",
+      "<span class=\"user-yellow\">hato_</span>",
+      "<span class=\"user-yellow\">kouty</span>"
+    ]
   }
 }

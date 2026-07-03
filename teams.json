@@ -1,12 +1,4 @@
 {
-  "jiTUSryokusyugi": {
-    "team_rating": 2006,
-    "members": [
-      "<span class=\"user-blue\">lexi38623</span>",
-      "<span class=\"user-blue\">Tehom</span>",
-      "<span class=\"user-cyan\">Yuulis</span>"
-    ]
-  },
   "FastIO_SlowBrain": {
     "team_rating": 1537,
     "members": [
@@ -341,6 +333,54 @@
       "<span class=\"user-cyan\">MisumiCoder</span>",
       "<span class=\"user-cyan\">Lumium</span>",
       "<span class=\"user-green\">pealsha</span>"
+    ]
+  },
+  "CompetitiveProgrammingKaguya!": {
+    "team_rating": 1829,
+    "members": [
+      "<span class=\"user-cyan\">mitsu0523</span>",
+      "<span class=\"user-blue\">Nauclhlt</span>",
+      "mono_0812"
+    ]
+  },
+  "KeepNoPenalty": {
+    "team_rating": 1557,
+    "members": [
+      "\u304f\u3089\u3052",
+      "<span class=\"user-cyan\">MNoNamer</span>",
+      "<span class=\"user-cyan\">pexisgle</span>"
+    ]
+  },
+  "UriboFind": {
+    "team_rating": 1614,
+    "members": [
+      "<span class=\"user-cyan\">poisonkumaa</span>",
+      "<span class=\"user-cyan\">dekavit</span>",
+      "<span class=\"user-brown\">motokik</span>"
+    ]
+  },
+  "NUtrias": {
+    "team_rating": 1480,
+    "members": [
+      "<span class=\"user-cyan\">melo25</span>",
+      "<span class=\"user-cyan\">imo1</span>",
+      "<span class=\"user-green\">yaoresugi</span>"
+    ]
+  },
+  "code_ga_nei": {
+    "team_rating": 1546,
+    "members": [
+      "<span class=\"user-cyan\">kame_kuma</span>",
+      "<span class=\"user-cyan\">syoyudango</span>",
+      "<span class=\"user-brown\">gray_cat_</span>"
+    ]
+  },
+  "CodeWarriors": {
+    "team_rating": 1511,
+    "members": [
+      "<span class=\"user-green\">HIKKY1317</span>",
+      "<span class=\"user-cyan\">olff</span>",
+      "<span class=\"user-green\">stratempest</span>"
     ]
   }
 }

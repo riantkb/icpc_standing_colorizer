@@ -438,5 +438,21 @@
       "<span class=\"user-green\">chlorine__</span>",
       "<span class=\"user-green\">ta2maru</span>"
     ]
+  },
+  "Hamstra": {
+    "team_rating": 1257,
+    "members": [
+      "<span class=\"user-cyan\">yuyuyu</span>",
+      "<span class=\"user-unrated\">shima</span>",
+      "<span class=\"user-unrated\">konpeitoo</span>"
+    ]
+  },
+  "PleaseLetUsUseACL": {
+    "team_rating": 1528,
+    "members": [
+      "<span class=\"user-cyan\">yoniha</span>",
+      "<span class=\"user-green\">sakamoti55</span>",
+      "<span class=\"user-brown\">kocha0811</span>"
+    ]
   }
 }

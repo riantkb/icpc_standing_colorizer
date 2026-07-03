@@ -4,7 +4,7 @@
 name: Python application
 on:
   schedule:
-    - cron:  '0 */6 * * *'
+    - cron:  '0 */2 * * *'
   # push:
   #   branches: [ master ]
   workflow_dispatch:

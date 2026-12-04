@@ -518,5 +518,29 @@
       "<span class=\"user-orange\">Mitsubachi</span>",
       "<span class=\"user-yellow\">anmichi</span>"
     ]
+  },
+  "Reboot Ssal Game": {
+    "team_rating": 2499,
+    "members": [
+      "<span class=\"user-yellow\">annyeong1</span>",
+      "<span class=\"user-yellow\">JYJin</span>",
+      "<span class=\"user-yellow\">kolorvxl</span>"
+    ]
+  },
+  "nyu-in": {
+    "team_rating": 1769,
+    "members": [
+      "<span class=\"user-blue\">primesosu</span>",
+      "<span class=\"user-cyan\">YuuuT</span>",
+      "<span class=\"user-green\">saya_38_t</span>"
+    ]
+  },
+  "M4ryRose": {
+    "team_rating": 1749,
+    "members": [
+      "<span class=\"user-blue\">hare1</span>",
+      "<span class=\"user-green\">mamime19</span>",
+      "<span class=\"user-cyan\">Guran08</span>"
+    ]
   }
 }

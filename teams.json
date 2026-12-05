@@ -528,7 +528,7 @@
     ]
   },
   "nyu-in": {
-    "team_rating": 1769,
+    "team_rating": 1778,
     "members": [
       "<span class=\"user-blue\">primesosu</span>",
       "<span class=\"user-cyan\">YuuuT</span>",
@@ -557,6 +557,14 @@
       "<span class=\"user-cyan\">kssaaaaaaaaaaan</span>",
       "<span class=\"user-cyan\">yantaro</span>",
       "<span class=\"user-blue\">itokoi</span>"
+    ]
+  },
+  "TORA NI TSUBASA": {
+    "team_rating": 1717,
+    "members": [
+      "<span class=\"user-blue\">sabawo</span>",
+      "<span class=\"user-cyan\">Drosera</span>",
+      "<span class=\"user-green\">nelpatra</span>"
     ]
   }
 }
